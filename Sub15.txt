@@ -3,8 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://e2f3ddd0-10f1-421f-b684-4c943986da65@45.86.61.133:443?security=reality&encryption=none&pbk=GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=15affa0af66dfc79#YFZ 768 @Outline_Vpn
-vless://e2f3ddd0-10f1-421f-b684-4c943986da65@45.86.61.133:443?security=reality&encryption=none&pbk=GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=15affa0af66dfc79#monix_shop ⚡
 vless://e2f3ddd0-10f1-421f-b684-4c943986da65@45.86.61.133:443?security=reality&encryption=none&pbk=GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=15affa0af66dfc79#✅ t.me/bigAVPN ایران آزاد 👑
 vless://e2f3ddd0-10f1-421f-b684-4c943986da65@45.86.61.133:443?security=reality&encryption=none&pbk=GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=15affa0af66dfc79#Tel-@AZARBAYJAB1🍶 5
 vless://e324f793-580c-43b7-9d23-58119efbcc9d@8.6.112.0:443?security=tls&encryption=none&insecure=0&host=worker3.cexop17836.workers.dev&fp=chrome&type=ws&allowInsecure=0#@ConfigV2RayNG
@@ -503,3 +501,5 @@ vmess://5c040f1d-45db-43bd-8d46-e4950e433735@172.111.130.6:11371?encryption=auto
 vmess://5c040f1d-45db-43bd-8d46-e4950e433735@173.232.186.24:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#🌲65@oneclickvpnkeys
 vmess://5c040f1d-45db-43bd-8d46-e4950e433735@185.230.230.15:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#🌲71@oneclickvpnkeys
 vmess://5c040f1d-45db-43bd-8d46-e4950e433735@185.230.230.8:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#🌲70@oneclickvpnkeys
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@186.241.190.17:1270?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#⛳3@oneclickvpnkeys
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@188.191.111.36:11371?encryption=auto&security=tls&sni=xmfhlpy.com&type=tcp#⛳44@oneclickvpnkeys
